@@ -8,7 +8,7 @@ Before starting your translation, please express your intension in the ["Add mor
 
 The principle is translating city and country names in the English master without adding or removing anything to make sure that all the language versions are comparable. 
 
-## Finding spelling in your language
+### Finding spelling in your language
 
 There are cities or countries in the English master that you have never hear of, but you can still find how to spell them in a general dictionary of on [Wikipedia(https://en.wikipedia.org/wiki/Main_Page) in the language. On Wikipedia, the easiest way to find the spelling in your language is finding pages for countries in English and switch to your language using the "Languages" menu on the side bar.
 
