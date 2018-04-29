@@ -31,6 +31,13 @@ toks <- tokens("Austria Australia")
 tokens_select(toks, "Austra*") # matches "Australia"
 tokens_select(toks, "Austr*") # matches "Austria" and "Australia"
 ```
+### File format
 
- 
+The seed dictionaries are all in **quanteda**'s dictionary format, which is basically a YAML format. They should have hierarchical structure (region > sub-region > country), and countries are sorted by country code in alphabetical order within sub-regions. Keywords for a country should be in the same order as the English master (country, country demonym, city, city demonym). Words should be separated by a comma followed by a whitespace; quotation is not necessary; *file encoding must be UTF-8*.
+
+If you want to check the file format is correct, you can load and print it using **quanteda**:
+```r
+require(quanteda)
+dictionary(file = "your-dictionary.yml")
+```
 
