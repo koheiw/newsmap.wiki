@@ -6,7 +6,7 @@ Before starting your translation, please express your intension in the ["Add mor
 
 ## How to translating seed dictionary
 
-The principle is translating city and country names in the English master without adding or removing anything to make sure that all the language versions are comparable. 
+The principle is translating city and country names in the English master *without adding or removing anything* to make sure that all the language versions are comparable. 
 
 ### Finding spelling in your language
 
