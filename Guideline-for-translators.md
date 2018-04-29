@@ -30,7 +30,7 @@ In the master dictionary, wildcard "*" is used at the end of keywords because En
 If you want to test your wildcard pattens, you can run a short R code using [**quanteda**](https://github.com/quanteda/quanteda):
 ```r
 require(quanteda)
-toks <- tokens("Austria Australia")
+toks <- tokens("I like Austria and Australia")
 tokens_select(toks, "Austra*") # matches "Australia"
 tokens_select(toks, "Austr*") # matches "Austria" and "Australia"
 ```
