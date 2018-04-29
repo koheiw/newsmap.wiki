@@ -1,16 +1,24 @@
-Users of the the package helped me to translate them into the English master into [other languages](https://github.com/koheiw/newsmap/tree/master/dict), but we are missing many important ones like French, Chinese, Arabic... So, I welcome your contribution to translate the master into your language. If you are interested in continuing, please post your comment in the ["Add more seed dictionaries"](https://github.com/koheiw/newsmap/issues/6) page so that we will not duplicate the effort.
+Users of the the package helped me to translate the English master into [other languages](https://github.com/koheiw/newsmap/tree/master/dict). I appreciate their contribution seed because dictionaries are the essence of this package, and dictionaries in multiple languages allow users to perform multi-lingual analysis of texts.
+
+However, we are still missing many important languages like French, Chinese, Arabic... So, I want you to translate the master into your language. Usually it takes only 3-4 hours to translation the master into other languages. Once your translation is accepted, I will add your name to the dictionary header and list of contributors in the descriptions file (I am also planing publish this package on CRAN in the future).
+
+If you are interested in continuing, please post your comment in the ["Add more seed dictionaries"](https://github.com/koheiw/newsmap/issues/6) page so that we will not duplicate the effort.
 
 ## How to translating seed dictionary
 
 The principle is translating city and country names in the English master without adding or removing anything to make sure that all the language versions are comparable. 
 
+## Finding spelling in your language
+
+There are cities or countries in the English master that you have never hear of, but you can still find how to spell them in a general dictionary of on [Wikipedia(https://en.wikipedia.org/wiki/Main_Page) in the language. On Wikipedia, the easiest way to find the spelling in your language is finding pages for countries in English and switch to your language using the "Languages" menu on the side bar.
+
 ### Missing place names
 
-Cities in the English master are restricted to official or de facto capitals or largest cities to keep the list in manageable size. If you think there are missing cities, please [open a separate issue](https://github.com/koheiw/newsmap/issues) so that we can discuss and update all the languages in coordinated manner.
+Cities in the English master are restricted to official or de facto capitals or largest cities to keep the list in manageable size. If you think there are missing cities, please [open a separate issue](https://github.com/koheiw/newsmap/issues) so that we can discuss and update all the language versions in coordinated manner.
 
 ### Ambiguous place names
 
-However, if there is any inherently ambiguous place names (e.g. different places have the same name) in your language, you should either remove them all or include only the most frequent one. For example, there is a city called London in Ontario, Canada, but we do not include this because "London" usually refers to the capital of the United Kingdom.
+If there are inherently ambiguous place names (e.g. different places have the same name) in your language, you should either exclude all of them or include only the most frequent one. For example, there is a city called London in Ontario, Canada, but we do not include this because "London" usually refers to the capital of the United Kingdom.
 
 ### Wildcard patterns
 
@@ -20,8 +28,8 @@ If you want to test your wildcard pattens, you can run a short R code using [**q
 ```r
 require(quanteda)
 toks <- tokens("Austria Australia")
-tokens_select(toks, "Austra*") # maches "Australia"
-tokens_select(toks, "Austr*") # maches "Austria" and "Australia"
+tokens_select(toks, "Austra*") # matches "Australia"
+tokens_select(toks, "Austr*") # matches "Austria" and "Australia"
 ```
 
  
