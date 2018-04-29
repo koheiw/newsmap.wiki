@@ -1,1 +1,1 @@
-Welcome to the newsmap wiki!
+- [Guideline for translators](https://github.com/koheiw/newsmap/wiki/Guideline)
