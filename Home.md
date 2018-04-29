@@ -1,1 +1,1 @@
-- [Guideline for translators](https://github.com/koheiw/newsmap/wiki/Guideline)
+- [Guideline for translators](https://github.com/koheiw/newsmap/wiki/Guideline-for-translators)
