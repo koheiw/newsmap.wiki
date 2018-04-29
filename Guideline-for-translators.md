@@ -10,7 +10,10 @@ The principle is translating city and country names in the English master withou
 
 ### Finding spelling in your language
 
-There are cities or countries in the English master that you have never hear of, but you can still find how to spell them in a general dictionary of on [Wikipedia(https://en.wikipedia.org/wiki/Main_Page) in the language. On Wikipedia, the easiest way to find the spelling in your language is finding pages for countries in English and switch to your language using the "Languages" menu on the side bar.
+There are cities or countries in the English master that you have never hear of, but you can still find how to spell them in a general dictionary of on [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) in the language. On Wikipedia, the easiest way to find the spelling in your language is finding pages for countries in English and switch to your language using the "Languages" menu on the side bar.
+
+### Name variants
+If a countries are called by different names like "Ivory Coast" and "Côte d'Ivoire", you should include all of them as far as they are commonly used. The same apply to spieling variants.
 
 ### Missing place names
 
