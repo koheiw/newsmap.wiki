@@ -1,6 +1,6 @@
 Users of this package helped me to translate the English master into [other languages](https://github.com/koheiw/newsmap/tree/master/dict). I appreciate their contribution, because seed dictionaries are the essence of this package, and dictionaries in multiple languages allow other users to perform multi-lingual analysis of texts.
 
-However, we are still missing many important languages like French, Chinese, Arabic... So, I want you to translate the English master into your language. Usually it takes only 3-4 hours to translation the master into another language. Once your translation is accepted, I will add your name to the dictionary header and list of contributors in the package's descriptions file.
+However, we are still missing many important languages. So, I want you to translate the English master into your language. Usually it takes only 3-4 hours to translation the master into another language. Once your translation is accepted, I will add your name to the dictionary header and list of contributors in the package's descriptions file.
 
 Before starting your translation, please express your intention in the ["Add more seed dictionaries"](https://github.com/koheiw/newsmap/issues/6) page so that we will not duplicate the effort.
 
